@@ -1,5 +1,6 @@
 <template>
     <button @click="child1action">child1</button>
+    
 </template>
 <script setup>
 import { inject } from 'vue'
